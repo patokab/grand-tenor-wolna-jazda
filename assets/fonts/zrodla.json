@@ -1,0 +1,50 @@
+[
+  {
+    "file": "gt-ceny.woff2",
+    "source": "https://github.com/google/fonts/tree/main/ofl/anton",
+    "source_file": "Anton-Regular.ttf",
+    "source_sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+    "axes": null,
+    "subset": true,
+    "bytes": 18360,
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "gt-gotyk.ttf",
+    "source": "https://github.com/google/fonts/tree/main/ofl/pirataone",
+    "source_file": "PirataOne-Regular.ttf",
+    "source_sha256": "5347a2e155589ecf667d4b766613c8ee003edde9f83717fd24c09599a4b1ecc0",
+    "axes": null,
+    "subset": false,
+    "bytes": 56316,
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "gt-bank.woff2",
+    "source": "https://github.com/google/fonts/tree/main/ofl/saira",
+    "source_file": "Saira[wdth,wght].ttf",
+    "source_sha256": "9d050fc5a01c85f74c4257c207d50b55d1e40c37308c642f974a2c5003231dde",
+    "axes": {
+      "wdth": 112.5,
+      "wght": 700
+    },
+    "subset": true,
+    "bytes": 13996,
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "gt-tekst.woff2",
+    "source": "https://github.com/google/fonts/tree/main/ofl/jost",
+    "source_file": "Jost[wght].ttf",
+    "source_sha256": "6343b70971000b04c5d401c96ae08ce371086135e999d5e1e1413039c0213076",
+    "axes": {
+      "wght": [
+        400,
+        700
+      ]
+    },
+    "subset": true,
+    "bytes": 27164,
+    "license": "OFL-1.1"
+  }
+]

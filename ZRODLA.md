@@ -105,3 +105,56 @@ Nadruk „ZWIERZACZEK / GAJOWA 43” to własny rastrowy napis, bez żadnego log
 - `src/sienki.js`: przebieg ul. ks. Ludwika Sieńki i dróg wokół oraz obrysy bazyliki (OSM 1118705652) i Focus Mall (OSM 122856863) z danych OpenStreetMap (ODbL, atrybucja w menu i pauzie, MAPA.md). Bryła bazyliki (rotunda, portyk na ryzalicie od północy, kopuła z 24 żebrami, miedziana latarnia ze złoconymi konturami, krzyż 6 m) według opisu w artykule Wikipedii „Bazylika św. Wincentego à Paulo w Bydgoszczy” (CC BY-SA, tylko jako źródło faktów) i obejrzanych panoram Street View z 2025 r. Zdjęć nie użyto jako tekstur.
 - `src/focus-mall.js`: wnętrza Focus Mall (3 poziomy, schody ruchome, winda, kino, strefa jedzenia, sala zabaw) i wnętrze bazyliki (kasetony kopuły z rozetami, ołtarz z dwiema kolumnami korynckimi, chór z organami). Układ wnętrza galerii to stylizacja gry, nie inwentaryzacja. Wszystkie szyldy, nazwy lokali, plakaty i tytuły filmów są fikcyjne; bez logotypów i znaków towarowych.
 - Faktury: istniejące CC0 z Poly Haven (`tynk`, `kostka`, `liscie`, `kora`, `roleta`) z tintem; reszta (posadzki, kasetony, sufity, schody, szyldy, plakaty, obraz ołtarzowy) rysowana proceduralnie w canvasie w czasie działania gry.
+
+## Ilustracje intro i ładowania
+
+Autor: **Bartosz**. Własne, wygenerowane ilustracje do Grand Tenor, dostarczone jako dziewięć PNG. Przedstawione prawdziwe osoby zgodziły się na wykorzystanie wizerunku. W grze użyto WebP 1600×901 px z zachowanymi proporcjami oryginału, tylko po skalowaniu i kompresji (bez retuszu, bez assetów Rockstar).
+
+| Plik w `assets/art/` | Treść |
+|---|---|
+| `miedziany-kociol.webp` | Seba w czapce Mikołaja, Bartek jako elf i Grześ w kaszkiecie przy kotle |
+| `swiateczny-duet.webp` | Seba i Bartek na kanapie |
+| `szymon-lab.webp` | Szymon przy szafie hodowlanej |
+| `szymon-korytarz.webp` | Szymon w płaszczu na korytarzu |
+| `grzes-lozko.webp` | Grześ na łóżku na Świętojańskiej |
+| `grzes-kreatyna.webp` | Grześ i kreatyna, oryginalny napis „GRAND TENOR ADVENTURES BYDGOSZC7” pozostawiony bez zmian |
+| `grzes-sanie.webp` | Grześ pcha sanie treningowe w PAKERNI |
+| `grzes-mokka.webp` | Grześ pod białą Mokką: logo Opla i napis „MOKKA” zachowano na decyzję Bartosza jako wyjątek od `DESIGN.md` tylko dla tej ilustracji |
+| `retro-telewizor.webp` | Telewizor „UWAGA! NIE DOTYKAĆ”, bez postaci, tylko ekrany ładowania |
+
+## Muzyka
+- `assets/audio/intro-theme.mp3` — „Gangster Swagger”, wygenerowane przez Bartosza w Suno (plan darmowy: użytek niekomercyjny). Przycięte do 1:32, wyciszenie od 1:28, głośność −16 LUFS.
+- `assets/audio/radio/` — piosenki radiowe dostarczone przez Bartosza (Suno, plan niekomercyjny); nazwy wykonawców fikcyjne. Głośność wyrównana do −16 LUFS.
+- `assets/audio/radio/*/NN-dj-*.mp3` — zapowiedzi prowadzących: ElevenLabs (eleven_multilingual_v2, głosy z biblioteki: Niemek, Kinga, Nagy, Gabriel), teksty własne.
+
+## Efekty i tło (SFX)
+
+Wszystkie pliki poniżej są w `assets/audio/sfx/`, na licencji [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Freesound: publiczne podglądy nagrań. Kenney: oryginalne paczki według stron autora, pliki z [lustra Gamesounds.xyz](https://gamesounds.xyz/?dir=Kenney%27s%20Sound%20Pack). Przycięcie, wyrównanie głośności `ffmpeg loudnorm` (cele −21 do −29 LUFS zależnie od roli), krótkie przenikanie na łączeniach pętli i konwersja do MP3. Ujęcia plenerowe i dźwięk tramwaju to nagrania ogólne, nie nagrania z Bydgoszczy. Brak dźwięków Rockstar i innych gier komercyjnych.
+
+| Plik | Zdarzenie | Autor / oryginał (CC0 1.0) |
+|---|---|---|
+| `engine.mp3` | pętla silnika — obroty i głośność zależne od jazdy | Chayse S. (`DigPro120`), [Car engine idling](https://freesound.org/s/811915/) |
+| `horn.mp3` | klakson gracza | DeVern, [Car Horn Honk.wav](https://freesound.org/s/349922/) |
+| `skid.mp3` | opony — ostry skręt lub hamowanie | audible-edge, [Chrysler LHS tire squeal 04](https://freesound.org/s/71739/) |
+| `impact.mp3` | zderzenie — natężenie zależne od prędkości uderzenia | squareal, [Car Crash](https://freesound.org/s/237375/), montaż autorskich nagrań foley |
+| `door-open.mp3` | klamka i otwarcie drzwi przy wsiadaniu/wysiadaniu | djfigs1, [Car Door Open & Close](https://freesound.org/s/784747/), pierwsza część |
+| `door-close.mp3` | zatrzaśnięcie drzwi przy wsiadaniu/wysiadaniu | djfigs1, [Car Door Open & Close](https://freesound.org/s/784747/), druga część |
+| `step-stone-a.mp3` | krok na chodniku (A) | Fantozzi, obróbka qubodup, [Footsteps (Grass/Sand & Stone)](https://opengameart.org/content/fantozzis-footsteps-grasssand-stone), `Fantozzi-StoneL1.flac` |
+| `step-stone-b.mp3` | krok na chodniku (B) | Fantozzi, obróbka qubodup, [Footsteps (Grass/Sand & Stone)](https://opengameart.org/content/fantozzis-footsteps-grasssand-stone), `Fantozzi-StoneR2.flac` |
+| `step-grass-a.mp3` | krok w parku/na ziemi (A) | Fantozzi, obróbka qubodup, [Footsteps (Grass/Sand & Stone)](https://opengameart.org/content/fantozzis-footsteps-grasssand-stone), `Fantozzi-SandL1.flac` |
+| `step-grass-b.mp3` | krok w parku/na ziemi (B) | Fantozzi, obróbka qubodup, [Footsteps (Grass/Sand & Stone)](https://opengameart.org/content/fantozzis-footsteps-grasssand-stone), `Fantozzi-SandR2.flac` |
+| `step-indoor-a.mp3` | krok we wnętrzu (A) | Kenney, [RPG Audio](https://kenney.nl/assets/rpg-audio), `footstep02.ogg` |
+| `step-indoor-b.mp3` | krok we wnętrzu (B) | Kenney, [RPG Audio](https://kenney.nl/assets/rpg-audio), `footstep05.ogg` |
+| `city.mp3` | pętla ulicy za dnia — ruch i ptaki | SoundDesignForYou, [Cars & Birds Ambience (UK Town)](https://freesound.org/s/646665/) |
+| `city-night.mp3` | pętla ulicy po włączeniu zmierzchu | puppetmaster685719, [City at night Ambience.wav](https://freesound.org/s/641211/) |
+| `room.mp3` | cicha pętla wnętrza | artemditkovsky, [Room Tone Small Apartment](https://freesound.org/s/860933/) |
+| `phone-open.mp3` | otwarcie telefonu | Kenney, [Interface Sounds](https://kenney.nl/assets/interface-sounds), `open_001.ogg` |
+| `phone-close.mp3` | schowanie telefonu | Kenney, [Interface Sounds](https://kenney.nl/assets/interface-sounds), `close_001.ogg` |
+| `sms.mp3` | nowa wiadomość | Kenney, [Interface Sounds](https://kenney.nl/assets/interface-sounds), `confirmation_002.ogg` |
+| `menu.mp3` | wybór w menu | Kenney, [Interface Sounds](https://kenney.nl/assets/interface-sounds), `click_003.ogg` |
+| `mission.mp3` | „MISJA ZALICZONA!” | Kenney, [Music Jingles](https://kenney.nl/assets/music-jingles), `jingles-hit_05.ogg` |
+| `cash.mp3` | transakcja w banku | Kenney, [RPG Audio](https://kenney.nl/assets/rpg-audio), `handleCoins.ogg` |
+| `tram.mp3` | pętla jazdy z perspektywy pasażera | kallonen, [Tram3](https://freesound.org/s/839543/) |
+| `tram-bell.mp3` | odjazd tramwaju z przystanku podczas przejazdu gracza | 16HPanskaWillheimova_Sara, [11-3 Tram bell](https://freesound.org/s/497561/) |
+
+Przy dystrybucji umieść `city.mp3`, `city-night.mp3` i `room.mp3` obok `index.html` w powyższym katalogu. Pozostałe efekty są już osadzone w HTML przez `npm run build`. Build bez katalogu efektów nie składa żądań o nieistniejące pliki; istniejące wcześniej radio, muzyka i kwestie głosowe są odrębne.
